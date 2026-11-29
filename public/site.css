@@ -247,3 +247,10 @@ html.a11y-still{scroll-behavior:auto}
 .login .logo{color:var(--ink);font-size:1.5rem}
 .toast{position:fixed;bottom:22px;inset-inline:0;margin-inline:auto;width:max-content;max-width:calc(100vw - 32px);background:#14171c;color:#f1e9da;padding:11px 20px;border-radius:99px;font-weight:700;z-index:80;box-shadow:0 10px 30px -10px rgba(0,0,0,.6)}
 .slots[aria-busy=true]{opacity:.5}
+
+/* הסכמה למדיניות הפרטיות בטופס, וקישורי המדיניות בתחתית העמוד */
+.chk{align-items:flex-start;line-height:1.5}
+.chk input{flex:none;margin-top:4px}
+.chk a{color:inherit;font-weight:700;text-decoration:underline}
+.foot-legal{flex-basis:100%;line-height:2}
+.foot-legal a{text-decoration:underline}

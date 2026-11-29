@@ -88,7 +88,7 @@ $("#book-form").addEventListener("submit",async e=>{
   if(!pickTime){err.textContent="נא לבחור שעה פנויה.";return;}
   if(name.length<2){err.textContent="נא למלא שם מלא.";$("#b-name").focus();return;}
   if(!PHONE.test(phone)){err.textContent="מספר הטלפון לא תקין. דוגמה: 050-1234567";$("#b-phone").focus();return;}
-  if(!$("#b-ok").checked){err.textContent="צריך לאשר שניצור איתך קשר בנוגע לתור.";$("#b-ok").focus();return;}
+  if(!$("#b-ok").checked){err.textContent="צריך לסמן הסכמה למדיניות הפרטיות כדי לקבוע תור.";$("#b-ok").focus();return;}
   err.textContent="";sending=true;btn.disabled=true;
   const t=pickTime;
   const r=await api("/api/book",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({svc:svc.id,date:d,time:t,name,phone,note:$("#b-note").value.trim(),consent:true,web:$("#b-web").value})});

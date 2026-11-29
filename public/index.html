@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&family=Suez+One&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/consent.css">
 </head>
 <body>
 <a class="skip" href="#top">דילוג לתוכן הראשי</a>
@@ -116,7 +117,7 @@
       <div class="f"><label for="b-note">בקשה מיוחדת (לא חובה)</label><input id="b-note" maxlength="200"></div>
       <div class="hp" aria-hidden="true"><label for="b-web">אתר</label><input id="b-web" tabindex="-1" autocomplete="off"></div>
       <div class="sum" id="b-sum" aria-live="polite"></div>
-      <label class="chk" style="margin-bottom:10px"><input type="checkbox" id="b-ok"> מאשר/ת שהמספרה תיצור איתי קשר בנוגע לתור</label>
+      <label class="chk" style="margin-bottom:10px"><input type="checkbox" id="b-ok" required aria-required="true"> <span>קראתי את <a href="/policies#privacy" target="_blank" rel="noopener">מדיניות הפרטיות</a> ואני מסכים/ה שהפרטים שמסרתי יישמרו וישמשו לשמירת התור וליצירת קשר בנוגע אליו</span></label>
       <p class="err" id="b-err" role="alert"></p>
       <button class="btn btn-main" type="submit" style="width:100%">קביעת התור</button>
       <div class="ok" id="b-done" role="status" hidden></div>
@@ -151,6 +152,7 @@
   <span>© <span id="yr"></span> <span class="ltr">Tomer BarBerSHOP</span></span>
   <span>נבנה על ידי <span class="ltr">AtarimCo</span></span>
   <a href="#negishut">הצהרת נגישות</a>
+  <span class="foot-legal"><a href="/policies#terms">תנאי שימוש</a> · <a href="/policies#privacy">מדיניות פרטיות</a> · <a href="/policies#cookies">מדיניות עוגיות</a> · <a href="/policies#refunds">ביטולים והחזרים</a> · <a href="/policies#business">פרטי העסק</a></span>
   <a href="/admin/">כניסה למערכת הניהול</a>
 </div></footer>
 </div>
@@ -199,5 +201,6 @@
 </div>
 
 <script src="/site.js" defer></script>
+<script src="/consent.js" data-key="barber" data-policies="/policies" defer></script>
 </body>
 </html>
